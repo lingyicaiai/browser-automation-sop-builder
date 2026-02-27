@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browser Automation SOP Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Browser Automation SOP Builder</h1>
+    <p class="subtitle">Turn a repetitive browser task into a clean SOP + Playwright starter script.</p>
+
+    <label>Task goal
+      <input id="goal" placeholder="e.g. Collect daily order IDs from dashboard and export CSV" />
+    </label>
+
+    <label>Target website
+      <input id="site" placeholder="e.g. https://example.com/admin" />
+    </label>
+
+    <label>Frequency
+      <select id="frequency">
+        <option>Daily</option>
+        <option>Weekly</option>
+        <option>On demand</option>
+      </select>
+    </label>
+
+    <label>Inputs (one per line)
+      <textarea id="inputs" rows="4" placeholder="Date range\nOrder status: Paid"></textarea>
+    </label>
+
+    <label>Expected output
+      <input id="output" placeholder="e.g. CSV file with order ID, amount, date" />
+    </label>
+
+    <button id="buildBtn">Build SOP</button>
+
+    <section id="result" class="hidden">
+      <h2>SOP</h2>
+      <pre id="sop"></pre>
+      <h2>Playwright Starter</h2>
+      <pre id="script"></pre>
+      <button id="copyBtn">Copy script</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
